@@ -25,8 +25,8 @@ export const validationMessages = {
 
 /**
  * The messages of the old Oloteo apps, with the validation messages: the ids of the old `MessageKey`, with the code
- * and flavor of the old message files. Their texts are `oloteoPhrases` of `olo-phrases` and `validationPhrases`. A
- * plain literal, so that bundlers drop it if it isn't used.
+ * and flavor of the old message files. `common_forbidden` and `common_unsupportedMediaType` are new. Their texts are
+ * `oloteoPhrases` of `olo-phrases` and `validationPhrases`. A plain literal, so that bundlers drop it if it isn't used.
  *
  * @example
  * export const Messages = defineMessages({ ...oloteoMessages, shop_outOfStock: { status: 409, flavor: 'warning' } });
@@ -42,8 +42,10 @@ export const oloteoMessages = {
   common_moved: { status: 301, flavor: 'success', fallback: true },
   common_badRequest: { status: 400, flavor: 'error', fallback: true },
   common_notAuthorized: { status: 401, flavor: 'warning', fallback: true },
+  common_forbidden: { status: 403, flavor: 'warning', fallback: true },
   common_notFound: { status: 404, flavor: 'error', fallback: true },
   common_toBigPayload: { status: 413, flavor: 'error', fallback: true },
+  common_unsupportedMediaType: { status: 415, flavor: 'error', fallback: true },
   common_bodyUnparsable: { status: 422, flavor: 'error', fallback: true },
   common_toManyRequests: { status: 429, flavor: 'error', fallback: true },
   common_serverError: { status: 500, flavor: 'error', fallback: true },
@@ -53,7 +55,7 @@ export const oloteoMessages = {
   contentManagement_deleted: { status: 200, flavor: 'success' },
   contentManagement_partialContentSaved: { status: 206, flavor: 'warning' },
   contentManagement_badPayload: { status: 400, flavor: 'error' },
-  contentManagement_idUnavailable: { status: 400, flavor: 'error' },
+  contentManagement_idUnavailable: { status: 409, flavor: 'error' },
   contentManagement_illegalOperation: { status: 400, flavor: 'error' },
   contentManagement_missingLanguage: { status: 400, flavor: 'error' },
   contentManagement_namesUnavailable: { status: 400, flavor: 'error' },

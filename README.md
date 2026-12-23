@@ -210,8 +210,10 @@ if (messageExtension.is(element)) Message.fromElement(element); // the message
 | `common_moved` | 301 | success |
 | `common_badRequest` | 400 | error |
 | `common_notAuthorized` | 401 | warning |
+| `common_forbidden` | 403 | warning |
 | `common_notFound` | 404 | error |
 | `common_toBigPayload` | 413 | error |
+| `common_unsupportedMediaType` | 415 | error |
 | `common_bodyUnparsable` | 422 | error |
 | `common_toManyRequests` | 429 | error |
 | `common_serverError` | 500 | error |

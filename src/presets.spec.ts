@@ -45,7 +45,7 @@ describe('oloteoMessages', () => {
   });
 
   it('uses only real HTTP statuses', () => {
-    const statuses = [200, 204, 206, 301, 400, 401, 404, 413, 415, 422, 429, 500, 503];
+    const statuses = [200, 204, 206, 301, 400, 401, 403, 404, 409, 413, 415, 422, 429, 500, 503];
     for (const [id, { status }] of specs) expect(statuses, id).toContain(status);
   });
 });

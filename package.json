@@ -1,6 +1,6 @@
 {
   "name": "olo-message",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Messages and results as plain data, with HTTP statuses, localised texts and validation messages",
   "license": "MIT",
   "author": "Sebastian Luksic",
@@ -42,7 +42,7 @@
     "typecheck": "tsc -p tsconfig.lib.json && tsc -p tsconfig.spec.json"
   },
   "dependencies": {
-    "olo-phrases": "^0.2.0",
+    "olo-phrases": "^0.2.1",
     "olo-rich-text": "^0.1.3"
   },
   "peerDependencies": {
